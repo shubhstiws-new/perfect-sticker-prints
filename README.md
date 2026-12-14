@@ -50,6 +50,20 @@ Your printer may be different. Use your own ring test numbers. A ruler works fin
 
 <img src="images/load.png" alt="How to load the sticker sheet into the back of the printer">
 
+Let glossy stickers sit for 2–3 minutes before peeling so the ink dries smudge-free.
+
+### Only need a few stickers? (Save the rest of the sheet)
+
+Pass `SLOT=FILE` pairs (`1`–`12`, row by row) to print only the spots you need and keep the rest blank for later. Add `--preview` to inspect the sheet before spending ink:
+
+```bash
+python3 tools/make_sheet.py 10=a.png 11=b.png 12=c.png --right 0.95 --up 0.28 --preview
+```
+
+The script automatically verifies **zero ink** lands on the unused labels.
+
+> **Tip:** Print the **bottom row first** (`10, 11, 12`). That keeps the top labels (`1–9`) flat and intact at the leading edge when you feed the same sheet back into a rear-tray printer later.
+
 ## The 3 secrets 🤫
 
 1. **The circles are not where the internet says.** The published numbers put our stickers 3 mm off. The spots on the map above are measured from a real sheet.
